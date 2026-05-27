@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Términos y Condiciones — FitAI</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --primary: #FF6B35;
+      --bg: #0A0E27;
+      --surface: #1A1F3A;
+      --card: #252B48;
+      --text: #FFFFFF;
+      --text-secondary: #B8BCC8;
+      --text-muted: #6C7293;
+      --border: #2A3050;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Inter', sans-serif;
+      line-height: 1.7;
+    }
+
+    nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 100;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 20px 40px;
+      background: rgba(10, 14, 39, 0.95);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-logo {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 32px;
+      color: var(--primary);
+      letter-spacing: 3px;
+      text-decoration: none;
+    }
+
+    .nav-back {
+      color: var(--text-secondary);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 500;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      transition: color 0.2s;
+    }
+
+    .nav-back:hover { color: var(--primary); }
+
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 120px 40px 80px;
+    }
+
+    .page-label {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--primary);
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 56px;
+      line-height: 1;
+      margin-bottom: 16px;
+    }
+
+    .updated {
+      color: var(--text-muted);
+      font-size: 13px;
+      margin-bottom: 48px;
+      padding-bottom: 48px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section {
+      margin-bottom: 48px;
+    }
+
+    h2 {
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    h2::before {
+      content: '';
+      display: block;
+      width: 4px;
+      height: 20px;
+      background: var(--primary);
+      border-radius: 2px;
+      flex-shrink: 0;
+    }
+
+    p {
+      color: var(--text-secondary);
+      font-size: 15px;
+      margin-bottom: 16px;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      margin-bottom: 16px;
+    }
+
+    ul li {
+      color: var(--text-secondary);
+      font-size: 15px;
+      padding: 8px 0 8px 24px;
+      position: relative;
+      border-bottom: 1px solid var(--border);
+    }
+
+    ul li:last-child { border-bottom: none; }
+
+    ul li::before {
+      content: '→';
+      position: absolute;
+      left: 0;
+      color: var(--primary);
+      font-weight: 700;
+    }
+
+    .highlight-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--primary);
+      border-radius: 12px;
+      padding: 20px 24px;
+      margin: 24px 0;
+    }
+
+    .highlight-box p { margin: 0; }
+
+    footer {
+      text-align: center;
+      padding: 40px;
+      border-top: 1px solid var(--border);
+      color: var(--text-muted);
+      font-size: 13px;
+    }
+
+    footer a { color: var(--primary); text-decoration: none; }
+
+    @media (max-width: 768px) {
+      nav { padding: 16px 20px; }
+      .container { padding: 100px 20px 60px; }
+      h1 { font-size: 40px; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="index.html" class="nav-logo">FitAI</a>
+    <a href="index.html" class="nav-back">← Volver al inicio</a>
+  </nav>
+
+  <div class="container">
+    <p class="page-label">Legal</p>
+    <h1>TÉRMINOS Y<br>CONDICIONES</h1>
+    <p class="updated">Última actualización: 27 de mayo de 2026</p>
+
+    <div class="section">
+      <h2>1. Aceptación de los términos</h2>
+      <p>Al descargar, instalar o usar FitAI, aceptás estos Términos y Condiciones en su totalidad. Si no estás de acuerdo con alguno de estos términos, no uses la aplicación.</p>
+    </div>
+
+    <div class="section">
+      <h2>2. Descripción del servicio</h2>
+      <p>FitAI es una aplicación móvil de fitness que ofrece:</p>
+      <ul>
+        <li>Planes de entrenamiento personalizados por grupo muscular</li>
+        <li>Seguimiento nutricional y de hidratación</li>
+        <li>Tracking GPS para actividades al aire libre</li>
+        <li>Coach de inteligencia artificial para consultas de fitness</li>
+        <li>Estadísticas y seguimiento del progreso personal</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>3. Uso de la aplicación</h2>
+      <p>Al usar FitAI te comprometés a:</p>
+      <ul>
+        <li>Proporcionar información verídica al registrarte</li>
+        <li>No usar la app para fines ilegales o no autorizados</li>
+        <li>No intentar acceder a sistemas o datos de otros usuarios</li>
+        <li>No reproducir, duplicar o vender ninguna parte del servicio</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>4. Advertencia médica</h2>
+      <div class="highlight-box">
+        <p>⚠️ FitAI no reemplaza el asesoramiento médico profesional. Consultá a un médico antes de comenzar cualquier programa de ejercicio, especialmente si tenés condiciones de salud preexistentes. El uso de la app es bajo tu propia responsabilidad.</p>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>5. Cuenta de usuario</h2>
+      <p>Para usar FitAI necesitás crear una cuenta. Sos responsable de mantener la confidencialidad de tu contraseña y de todas las actividades realizadas desde tu cuenta.</p>
+    </div>
+
+    <div class="section">
+      <h2>6. Planes y pagos</h2>
+      <p>FitAI ofrece un plan gratuito con funciones básicas y planes premium con acceso completo. Los pagos son procesados de forma segura y no almacenamos datos de tarjetas de crédito.</p>
+    </div>
+
+    <div class="section">
+      <h2>7. Propiedad intelectual</h2>
+      <p>Todo el contenido de FitAI — incluyendo textos, gráficos, logos, íconos e imágenes — es propiedad de FitAI y está protegido por las leyes de propiedad intelectual aplicables.</p>
+    </div>
+
+    <div class="section">
+      <h2>8. Limitación de responsabilidad</h2>
+      <p>FitAI no será responsable por daños directos, indirectos, incidentales o consecuentes que resulten del uso o la imposibilidad de uso de la aplicación.</p>
+    </div>
+
+    <div class="section">
+      <h2>9. Cambios en los términos</h2>
+      <p>Nos reservamos el derecho de modificar estos términos en cualquier momento. Te notificaremos de cambios significativos a través de la app o por email.</p>
+    </div>
+
+    <div class="section">
+      <h2>10. Contacto</h2>
+      <p>Si tenés preguntas sobre estos términos, contactanos en <a href="https://mail.google.com/mail/?view=cm&to=fitaigymapp@gmail.com&su=Terminos FitAI" target="_blank" style="color: var(--primary);">fitaigymapp@gmail.com</a></p>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2026 FitAI · <a href="privacidad.html">Política de privacidad</a> · <a href="mailto:fitaigymapp@gmail.com">Contacto</a></p>
+  </footer>
+
+</body>
+</html>
