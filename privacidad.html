@@ -1,12 +1,20 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Política de Privacidad — FitAI</title>
-  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet" />
   <style>
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
 
     :root {
       --primary: #FF6B35;
@@ -20,7 +28,13 @@
     }
 
     body {
-      background: var(--bg);
+      background-color: var(--bg);
+      background-image:
+        linear-gradient(rgba(255, 107, 53, 0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 107, 53, 0.03) 1px, transparent 1px),
+        linear-gradient(rgba(255, 255, 255, 0.015) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.015) 1px, transparent 1px);
+      background-size: 100px 100px, 100px 100px, 20px 20px, 20px 20px;
       color: var(--text);
       font-family: 'Inter', sans-serif;
       line-height: 1.7;
@@ -28,7 +42,9 @@
 
     nav {
       position: fixed;
-      top: 0; left: 0; right: 0;
+      top: 0;
+      left: 0;
+      right: 0;
       z-index: 100;
       display: flex;
       align-items: center;
@@ -58,7 +74,9 @@
       transition: color 0.2s;
     }
 
-    .nav-back:hover { color: var(--primary); }
+    .nav-back:hover {
+      color: var(--primary);
+    }
 
     .container {
       max-width: 800px;
@@ -90,7 +108,9 @@
       border-bottom: 1px solid var(--border);
     }
 
-    .section { margin-bottom: 48px; }
+    .section {
+      margin-bottom: 48px;
+    }
 
     h2 {
       font-size: 20px;
@@ -132,7 +152,9 @@
       border-bottom: 1px solid var(--border);
     }
 
-    ul li:last-child { border-bottom: none; }
+    ul li:last-child {
+      border-bottom: none;
+    }
 
     ul li::before {
       content: '→';
@@ -151,7 +173,9 @@
       margin: 24px 0;
     }
 
-    .highlight-box p { margin: 0; }
+    .highlight-box p {
+      margin: 0;
+    }
 
     footer {
       text-align: center;
@@ -161,15 +185,27 @@
       font-size: 13px;
     }
 
-    footer a { color: var(--primary); text-decoration: none; }
+    footer a {
+      color: var(--primary);
+      text-decoration: none;
+    }
 
     @media (max-width: 768px) {
-      nav { padding: 16px 20px; }
-      .container { padding: 100px 20px 60px; }
-      h1 { font-size: 40px; }
+      nav {
+        padding: 16px 20px;
+      }
+
+      .container {
+        padding: 100px 20px 60px;
+      }
+
+      h1 {
+        font-size: 40px;
+      }
     }
   </style>
 </head>
+
 <body>
 
   <nav>
@@ -184,7 +220,8 @@
 
     <div class="section">
       <h2>1. Introducción</h2>
-      <p>En FitAI nos tomamos muy en serio tu privacidad. Esta política describe cómo recopilamos, usamos y protegemos tu información personal cuando usás nuestra aplicación.</p>
+      <p>En FitAI nos tomamos muy en serio tu privacidad. Esta política describe cómo recopilamos, usamos y protegemos
+        tu información personal cuando usás nuestra aplicación.</p>
       <div class="highlight-box">
         <p>✅ Nunca vendemos tu información personal a terceros.</p>
       </div>
@@ -216,15 +253,19 @@
 
     <div class="section">
       <h2>4. Ubicación GPS</h2>
-      <p>FitAI solicita acceso a tu ubicación únicamente para el seguimiento de actividades al aire libre (correr, caminar, ciclismo). Podés revocar este permiso en cualquier momento desde la configuración de tu dispositivo.</p>
+      <p>FitAI solicita acceso a tu ubicación únicamente para el seguimiento de actividades al aire libre (correr,
+        caminar, ciclismo). Podés revocar este permiso en cualquier momento desde la configuración de tu dispositivo.
+      </p>
       <div class="highlight-box">
-        <p>📍 Solo accedemos a tu ubicación cuando tenés el tracking activo. Nunca rastreamos tu ubicación en segundo plano sin tu consentimiento.</p>
+        <p>📍 Solo accedemos a tu ubicación cuando tenés el tracking activo. Nunca rastreamos tu ubicación en segundo
+          plano sin tu consentimiento.</p>
       </div>
     </div>
 
     <div class="section">
       <h2>5. Almacenamiento y seguridad</h2>
-      <p>Tus datos se almacenan de forma segura en servidores protegidos usando Supabase. Implementamos medidas de seguridad estándar de la industria incluyendo encriptación SSL/TLS para todas las transmisiones de datos.</p>
+      <p>Tus datos se almacenan de forma segura en servidores protegidos usando Supabase. Implementamos medidas de
+        seguridad estándar de la industria incluyendo encriptación SSL/TLS para todas las transmisiones de datos.</p>
     </div>
 
     <div class="section">
@@ -251,17 +292,21 @@
 
     <div class="section">
       <h2>8. Retención de datos</h2>
-      <p>Conservamos tus datos mientras tu cuenta esté activa. Si eliminás tu cuenta, tus datos personales serán eliminados dentro de los 30 días siguientes a la solicitud.</p>
+      <p>Conservamos tus datos mientras tu cuenta esté activa. Si eliminás tu cuenta, tus datos personales serán
+        eliminados dentro de los 30 días siguientes a la solicitud.</p>
     </div>
 
     <div class="section">
       <h2>9. Menores de edad</h2>
-      <p>FitAI no está dirigida a menores de 18 años. No recopilamos intencionalmente información de menores. Si creés que un menor ha creado una cuenta, contactanos para eliminarla.</p>
+      <p>FitAI no está dirigida a menores de 18 años. No recopilamos intencionalmente información de menores. Si creés
+        que un menor ha creado una cuenta, contactanos para eliminarla.</p>
     </div>
 
     <div class="section">
       <h2>10. Contacto</h2>
-      <p>Para cualquier consulta sobre privacidad o para ejercer tus derechos, contactanos en <a href="https://mail.google.com/mail/?view=cm&to=fitaigymapp@gmail.com&su=Privacidad FitAI" target="_blank" style="color: var(--accent);">fitaigymapp@gmail.com</a></p>
+      <p>Para cualquier consulta sobre privacidad o para ejercer tus derechos, contactanos en <a
+          href="https://mail.google.com/mail/?view=cm&to=fitaigymapp@gmail.com&su=Privacidad FitAI" target="_blank"
+          style="color: var(--accent);">fitaigymapp@gmail.com</a></p>
     </div>
 
   </div>
@@ -271,4 +316,5 @@
   </footer>
 
 </body>
+
 </html>
